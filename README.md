@@ -2,7 +2,7 @@
 
 <img src="https://github.com/PHP-Sources/.github/raw/main/logos/bludit.webp" width="48" height="48" alt="Bludit">
 
-**Bludit 3.20.0** – Le CMS open source ultra-léger et flat-file pour créer des blogs et sites simples rapidement.
+**Bludit** – Le CMS open source ultra-léger et flat-file pour créer des blogs et sites simples rapidement.
 
 ### Points forts
 - Fonctionne sans base de données (fichiers plats)
@@ -12,13 +12,13 @@
 - SEO-friendly avec URLs propres
 - Idéal pour les blogs personnels, portfolios et petits sites
 
-### 📥 Accès au CMS
+### 📥 Dernière version du script
 
-**Site officiel et téléchargement :**
+**Explorez rapidement les fichiers via notre explorateur :**
 
-👉 **[Bludit - Site officiel](https://www.bludit.com/fr/)**
+👉 **[📂 Explorer Bludit 3.20.0](https://phpsources.net/x7g3p2.php?id=2112&name=bludit_3_20_0.zip)**
 
-**Et retrouvez la fiche complète, les mises à jour et le support sur :**
+**Et retrouvez la fiche complète, les mises à jour, le support et le téléchargement sur :**
 
 👉 **[Bludit sur phpsources.net](https://phpsources.net/script/php/blogs/2112-1_bludit,3.20.0)**
 
